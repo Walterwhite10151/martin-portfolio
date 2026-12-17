@@ -1,0 +1,8 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{--bg:#0B0D10;--bg2:#11151B;--card:#161B22;--fg:#F5F7FA;--mute:#9CA3AF;--line:#272D36;--ac:#8B9CF5;--ac2:#62D6C5;--hw:#F5B056}
+:root[data-theme=light]{--bg:#F7F8FA;--bg2:#EEF0F4;--card:#FFFFFF;--fg:#0B0D10;--mute:#4B5563;--line:#D9DDE4;--ac:#4F5FD6;--ac2:#0E8F7E;--hw:#B26A00}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--fg)}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px;border-radius:6px}
+.grid-bg{background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:28px 28px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition-duration:.01ms!important}}
